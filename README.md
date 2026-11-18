@@ -18,7 +18,8 @@
 * 💻 Learning **DSA, Backend & Cloud**
 * ☁️ AWS & Cloud Computing Enthusiast
 * 🌱 Currently building projects with **React, Next.js, Python & FastAPI**
-* 🎯 Goal: Software Development Engineer
+
+
 
 ---
 
