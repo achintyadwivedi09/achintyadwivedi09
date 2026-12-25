@@ -1,5 +1,119 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0c4a6e,100:0ea5e9&height=240&section=header&text=ACHINTYA%20DWIVEDI&fontSize=55&fontColor=f0f9ff&animation=fadeIn&fontAlignY=36&desc=SOFTWARE%20ENGINEERING%20%26%20CLOUD%20TECH&descSize=18&descAlignY=57" width="100%" alt="Achintya Dwivedi - Software Engineering and Cloud Tech"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=I+build+things+that+solve+real+problems;4x+AWS+Certified+%E2%98%81%EF%B8%8F;Full+Stack+%7C+Backend+%7C+Cloud+%7C+DevOps;Tech+for+social+good" alt="Typing intro"/>
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/ENTER_MY_PORTFOLIO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://achintyadwivediapy.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-020617?style=for-the-badge)](https://linkedin.com/in/dwivediachintya)
+[![Email](https://img.shields.io/badge/Email-020617?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:achintyadwivedi09@gmail.com)
+
+![Profile views](https://komarev.com/ghpvc/?username=achintyadwivedi09&style=flat-square&color=0ea5e9&label=visitors)
+
+</div>
+
+## `> whoami`
+
+```yaml
+achintya@cloud:~$ neofetch
+------------------------------------------------
+name       : Achintya Dwivedi
+role       : B.Tech CSE (Cloud Computing), SRMIST
+batch      : 2027
+home       : Prayagraj, Uttar Pradesh
+focus      : [ Cloud, Backend, Full Stack, DevOps ]
+learning   : [ DSA, System building ]
+mission    : Build for social good
+status     : Open to SDE opportunities
+```
+
+## `> ps aux | grep projects`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🍛 [Feedify](https://github.com/achintyadwivedi09/feedify)
+AI-driven food redistribution, moving surplus food to people who need it.
+**R² = 0.849** · data from **14 Indian cities**
+
+`Python` `Machine Learning`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 [NeuroTwin](https://github.com/achintyadwivedi09/neurotwin)
+Reads sleep, screen time, study and activity to assess student productivity and readiness.
+
+`TypeScript` `Next.js` `Supabase`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📄 RankedIn
+AI resume ranking engine that parses PDF and DOCX resumes. Born at a Samsung Innovation Campus hackathon.
+
+`React` `TypeScript` `Express` `Supabase`
+
+</td>
+<td width="50%" valign="top">
+
+### 📚 [LibraDesk](https://github.com/achintyadwivedi09/LibraDesk)
+Library management system.
+
+`Full Stack`
+
+</td>
+</tr>
+</table>
+
+## `> cat stack.json`
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,cpp,java,ts,react,nextjs,tailwind&theme=dark" alt="Languages and frontend"/>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,postgres,aws,git,github&theme=dark" alt="Backend, database and tools"/>
+
+</div>
+
+## `> ls ./certifications`
+
+<div align="center">
+
+![SAA](https://img.shields.io/badge/AWS-Solutions_Architect-FF9900?style=for-the-badge&labelColor=020617)
+![DEV](https://img.shields.io/badge/AWS-Developer-FF9900?style=for-the-badge&labelColor=020617)
+![AIF](https://img.shields.io/badge/AWS-AI_Practitioner-FF9900?style=for-the-badge&labelColor=020617)
+![CLF](https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=for-the-badge&labelColor=020617)
+<br/>
+![SAP](https://img.shields.io/badge/SAP-Generative_AI-0EA5E9?style=for-the-badge&labelColor=020617)
+![Oracle](https://img.shields.io/badge/Oracle-Cloud-F80000?style=for-the-badge&labelColor=020617)
+
+</div>
+
+## `> git log --stat`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=achintyadwivedi09&show_icons=true&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=E0F2FE&icon_color=38BDF8" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=achintyadwivedi09&layout=compact&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=E0F2FE" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=achintyadwivedi09&hide_border=true&background=020617&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideNums=E0F2FE&currStreakNum=E0F2FE&sideLabels=7DD3FC&dates=64748B" alt="Streak"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0c4a6e,100:0ea5e9&height=120&section=footer" width="100%" alt=""/>
+
+**Consistency beats intensity.**
+
+🚩 *Jai Shree Ram* 🚩
+
+</div>
+
+<!-- <div align="center">
+
 # Hey, I'm Achintya Dwivedi!👋
 
 ### Computer Science Student • Software Development Enthusiast
@@ -101,4 +215,4 @@
 *"Consistency beats intensity.
 Jai Shree Ram!"*
 
-</div>
+</div> -->
