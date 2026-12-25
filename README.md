@@ -1,68 +1,94 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Achintya Dwivedi - Software Engineering and Cloud Tech"/>
+<img src="./assets/coder.svg" width="100%" alt="Achintya Dwivedi — Software Engineering & Cloud Tech"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=I+build+things+that+solve+real+problems;4x+AWS+Certified+%E2%98%81%EF%B8%8F;Full+Stack+%7C+Backend+%7C+Cloud+%7C+DevOps;Tech+for+social+good" alt="Typing intro"/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://achintyadwivediapy.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://linkedin.com/in/dwivediachintya)
+[![Email](https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:achintyadwivedi09@gmail.com)
+
+</div>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/ENTER_MY_PORTFOLIO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://achintyadwivediapy.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-020617?style=for-the-badge)](https://linkedin.com/in/dwivediachintya)
-[![Email](https://img.shields.io/badge/Email-020617?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:achintyadwivedi09@gmail.com)
+### About
 
-![Profile views](https://komarev.com/ghpvc/?username=achintyadwivedi09&style=flat-square&color=0ea5e9&label=visitors)
+B.Tech CSE (**Cloud Computing**), **SRMIST** — Batch of **2027**.  
+Building clean, reliable software across full-stack, backend, and cloud.
 
-</div>
-
-<img src="./assets/h-about.svg" width="100%" alt="h-about"/>
-<img src="./assets/terminal.svg" width="100%" alt="terminal"/>
-
-<img src="./assets/h-projects.svg" width="100%" alt="h-projects"/>
-
-<p align="center">
-<a href="https://github.com/achintyadwivedi09/feedify"><img src="./assets/feedify.svg" width="49%" alt="feedify"/></a>
-<a href="https://github.com/achintyadwivedi09/neurotwin"><img src="./assets/neurotwin.svg" width="49%" alt="neurotwin"/></a>
-<img src="./assets/rankedin.svg" width="49%" alt="rankedin"/>
-<a href="https://github.com/achintyadwivedi09/LibraDesk"><img src="./assets/libradesk.svg" width="49%" alt="libradesk"/></a>
-</p>
-
-<img src="./assets/h-stack.svg" width="100%" alt="h-stack"/>
-<img src="./assets/stack.svg" width="100%" alt="stack"/>
-
-<div align="center">
-
-![SAA](https://img.shields.io/badge/AWS-Solutions_Architect-FF9900?style=for-the-badge&labelColor=020617)
-![DEV](https://img.shields.io/badge/AWS-Developer-FF9900?style=for-the-badge&labelColor=020617)
-![AIF](https://img.shields.io/badge/AWS-AI_Practitioner-FF9900?style=for-the-badge&labelColor=020617)
-![CLF](https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=for-the-badge&labelColor=020617)
 <br/>
-![SAP](https://img.shields.io/badge/SAP-Generative_AI-0EA5E9?style=for-the-badge&labelColor=020617)
-![Oracle](https://img.shields.io/badge/Oracle-Cloud-F80000?style=for-the-badge&labelColor=020617)
 
-</div>
+### Projects
 
-<img src="./assets/h-stats.svg" width="100%" alt="h-stats"/>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/achintyadwivedi09/feedify">Feedify</a></h4>
+      AI-driven food redistribution platform connecting surplus food with people who need it.<br/>
+      <sub><code>Python</code> &nbsp; <code>Next.js</code> &nbsp; <code>ML</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/achintyadwivedi09/neurotwin">NeuroTwin</a></h4>
+      Full-stack student productivity twin turning sleep, screen time, and study data into readiness insights.<br/>
+      <sub><code>TypeScript</code> &nbsp; <code>Next.js</code> &nbsp; <code>Supabase</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>RankedIn</h4>
+      AI resume ranking engine that parses PDF and DOCX resumes and ranks candidates.<br/>
+      <sub><code>React</code> &nbsp; <code>Express</code> &nbsp; <code>Supabase</code> &nbsp; · &nbsp; <i>private</i></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/achintyadwivedi09/LibraDesk">LibraDesk</a></h4>
+      Full-stack library management system for running catalog and borrowing workflows.<br/>
+      <sub><code>TypeScript</code> &nbsp; <code>Full Stack</code></sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### Tech
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=achintyadwivedi09&show_icons=true&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=E0F2FE&icon_color=38BDF8" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=achintyadwivedi09&layout=compact&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=E0F2FE" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=achintyadwivedi09&hide_border=true&background=020617&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideNums=E0F2FE&currStreakNum=E0F2FE&sideLabels=7DD3FC&dates=64748B" alt="Streak"/>
-
+![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8)
+![C++](https://img.shields.io/badge/C%2B%2B-0F172A?style=flat-square&logo=cplusplus&logoColor=38BDF8)
+![Java](https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=38BDF8)
+![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=38BDF8)
+![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8)
+![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+<br/>
+![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=38BDF8)
+![Flask](https://img.shields.io/badge/Flask-0F172A?style=flat-square&logo=flask&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8)
+![AWS](https://img.shields.io/badge/AWS-0F172A?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
+![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F05032)
 
 </div>
 
----
+<br/>
+
+### Certifications
 
 <div align="center">
 
-**Consistency beats intensity.**
+![AWS Solutions Architect](https://img.shields.io/badge/AWS-Solutions_Architect-FF9900?style=for-the-badge&labelColor=020617)
+![AWS Developer](https://img.shields.io/badge/AWS-Developer-FF9900?style=for-the-badge&labelColor=020617)
+![AWS AI Practitioner](https://img.shields.io/badge/AWS-AI_Practitioner-FF9900?style=for-the-badge&labelColor=020617)
+![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=for-the-badge&labelColor=020617)
+<br/>
+![SAP Generative AI](https://img.shields.io/badge/SAP-Generative_AI-0EA5E9?style=for-the-badge&labelColor=020617)
+![Oracle Cloud](https://img.shields.io/badge/Oracle-Cloud-F80000?style=for-the-badge&labelColor=020617)
 
-🚩 *Jai Shree Ram* 🚩
+</div>
 
-`EOF — thanks for visiting`
+<br/>
 
+<div align="center">
+  <sub><i>Consistency beats intensity.</i></sub>
 </div>
